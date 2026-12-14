@@ -1,9 +1,9 @@
 {
-    "version":  "0.5.0",
-    "code":  500,
-    "url":  "https://github.com/hackgaming82/zeus-updates/releases/download/mobile-v0.5.0/Zeus-Mobile-0.5.0.apk",
-    "sha256":  "cd725604393fcf1db7cc5c9bfb5a7d2cc728ee94d593e96ed18d794aa5a8281c",
-    "size":  11943414,
-    "notes":  "update",
-    "date":  "2026-12-14T22:44:05.9941496Z"
+    "version":  "0.5.1",
+    "code":  501,
+    "url":  "https://github.com/hackgaming82/zeus-updates/releases/download/mobile-v0.5.1/Zeus-Mobile-0.5.1.apk",
+    "sha256":  "5414d7213a443d2fa879522eef73ff285e9f5784b9cb1d6f80e33aaa2c0f9dc0",
+    "size":  11943622,
+    "notes":  "update fix",
+    "date":  "2026-12-14T22:49:30.0125341Z"
 }
